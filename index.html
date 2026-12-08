@@ -9,7 +9,7 @@
 <meta property="og:description" content="قطع محدودة العدد، مقاسات واضحة، والطلب على واتساب في خطوتين.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23221B17'/%3E%3Cpath d='M11 9l5 5 5-5 4 14H7z' fill='%23C4613F'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 <div class="demo-badge">نسخة تجريبية · الأسعار والمقاسات توضيحية</div>
@@ -46,22 +46,14 @@
           <a class="btn btn-primary" href="#catalog">اتفرجي على الكتالوج</a>
           <a class="btn btn-ghost" data-wa="hero" href="#catalog">اسألي على واتساب</a>
         </div>
-        <div class="swatches" role="group" aria-label="غيّري لون الموديل">
-          <span class="sw-label">اللون:</span>
-          <button class="sw is-on" type="button" data-color="#C4613F" data-ink="#A34E33" data-name="طيري" style="--sw:#C4613F" aria-label="طيري"></button>
-          <button class="sw" type="button" data-color="#3F4A3C" data-ink="#2F382C" data-name="زيتي" style="--sw:#3F4A3C" aria-label="زيتي"></button>
-          <button class="sw" type="button" data-color="#D9B382" data-ink="#B8935F" data-name="بيج" style="--sw:#D9B382" aria-label="بيج"></button>
-          <button class="sw" type="button" data-color="#221B17" data-ink="#0B0806" data-name="أسود" style="--sw:#221B17" aria-label="أسود"></button>
-          <span class="sw-name" id="swName">طيري</span>
-        </div>
         <ul class="hero-notes">
           <li>مقاسات حقيقية مش رمزية</li>
           <li>استبدال خلال 7 أيام</li>
           <li>توصيل لكل المحافظات</li>
         </ul>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <svg viewBox="0 0 560 500" role="img">
+      <div class="hero-art">
+        <svg viewBox="0 0 560 500" role="img" aria-hidden="true">
           <defs>
             <linearGradient id="bbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6EFE6"/><stop offset="1" stop-color="#EADCCB"/></linearGradient>
           </defs>
@@ -106,6 +98,14 @@
             <text x="452" y="431" text-anchor="middle" font-family="Arial" font-size="16" fill="#F6EFE6">S — XXL</text>
           </g>
         </svg>
+        <div class="swatches" role="group" aria-label="غيّري لون الموديل">
+          <span class="sw-label">اللون:</span>
+          <button class="sw is-on" type="button" data-color="#C4613F" data-ink="#A34E33" data-name="طيري" style="--sw:#C4613F" aria-label="طيري"></button>
+          <button class="sw" type="button" data-color="#3F4A3C" data-ink="#2F382C" data-name="زيتي" style="--sw:#3F4A3C" aria-label="زيتي"></button>
+          <button class="sw" type="button" data-color="#D9B382" data-ink="#B8935F" data-name="بيج" style="--sw:#D9B382" aria-label="بيج"></button>
+          <button class="sw" type="button" data-color="#221B17" data-ink="#0B0806" data-name="أسود" style="--sw:#221B17" aria-label="أسود"></button>
+          <span class="sw-name" id="swName">طيري</span>
+        </div>
       </div>
     </div>
   </section>
@@ -317,6 +317,6 @@
   <button class="mbar-btn mbar-main" id="mCart" type="button">السلة (<span id="mCartCount">0</span>)</button>
 </div>
 
-<script src="app.js?v=4"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>
