@@ -189,7 +189,7 @@ ul,ol{margin:0;padding:0;list-style:none}
   .nav-in{min-height:66px}
   .cart-btn span{display:none}
   .mbar{display:flex}
-  body{padding-bottom:74px}
+  body{padding-bottom:calc(82px + env(safe-area-inset-bottom))}
   .sec{padding:54px 0}
   .trust-in{grid-template-columns:repeat(2,1fr);gap:6px}
   .trust-item:nth-child(2){border-inline-end:0}
@@ -206,3 +206,6 @@ ul,ol{margin:0;padding:0;list-style:none}
   .hero-cta .btn{flex:1 1 100%}
   .pcard-art svg{aspect-ratio:4/3}
 }
+
+/* offset for sticky badge+nav when jumping to a section */
+section[id],#top{scroll-margin-top:calc(var(--badge-h) + 84px)}
